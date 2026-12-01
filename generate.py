@@ -7,10 +7,10 @@ from gauge_latticeqcd import *
 
 
 ### settings
-Nx = 16
-Ny = 16
-startcfg = 500000       # warm start (0) or existing cfg number to start the Markov chain
-Ncfg = 500002          # number of lattices to generate
+Nx = 8
+Ny = 8
+startcfg = 0       # warm start (0) or existing cfg number to start the Markov chain
+Ncfg = 102          # number of lattices to generate
 action = 'W'       # W = Wilson
 betas = [7.0, 9.0]      # betas to be generated, beta = 1/e^2
 Nhits = 10         # hits between each update
